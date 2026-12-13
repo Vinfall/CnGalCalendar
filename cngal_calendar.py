@@ -31,7 +31,7 @@ from ical.calendar_stream import IcsCalendarStream
 from ical.event import Event
 
 if TYPE_CHECKING:
-    from ty_extensions import Unknown
+    from ty_extensions._internal import Unknown
 
 # Output files
 _OUTPUT_FOLDER = "output/"
