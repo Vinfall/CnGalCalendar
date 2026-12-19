@@ -12,6 +12,7 @@ jobs:
     permissions:
       contents: write # required to make release
     runs-on: ubuntu-26.04
+    timeout-minutes: 30
     strategy:
       matrix:
         python-version: ["3.14"]
@@ -25,8 +26,7 @@ jobs:
         uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
           install: true
-          cache: true
-          cache_key_prefix: "release"
+          cache: false
           tool_versions: |
             python ${{ matrix.python-version }}
             uv latest
